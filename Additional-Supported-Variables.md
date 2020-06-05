@@ -4,12 +4,12 @@ Below is a table listing these additional variables of interest, the associated 
 
 | Variable            | Regional Association(s) | Level of Support | Scope    |
 | ------------------- | ----------------------- | ---------------- | -------- |
-| pH                  | Atlantic, St-Lawrence                | Pending          | National |
-| Air Temperature     | Atlantic, St-Lawrence                | Integrated       | National |
-| Barometric Pressure | Atlantic, St-Lawrence                | Integrated       | National |
-| Wind Speed          | Atlantic, St-Lawrence                | Integrated       | National |
-| Wind Direction      | Atlantic, St-Lawrence                | Integrated       | National |
-| Relative Humidity   | Atlantic, St-Lawrence                | Integrated       | National |
+| pH                  | Atlantic                | Pending          | National |
+| Air Temperature     | Atlantic                | Integrated       | National |
+| Barometric Pressure | Atlantic                | Integrated       | National |
+| Wind Speed          | Atlantic                | Integrated       | National |
+| Wind Direction      | Atlantic                | Integrated       | National |
+| Relative Humidity   | Atlantic                | Integrated       | National |
 | Microplastics       | Atlantic                | Evaluating       | Regional |
-| Bathymetry          | Atlantic, St-Lawrence                | Evaluating       | TBD      |
+| Bathymetry          | Atlantic                | Evaluating       | TBD      |
 
