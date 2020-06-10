@@ -1,0 +1,1 @@
+This page will be used to summarize controlled vocabularies which have been adopted by CIOOS with information on how they are applied. 
