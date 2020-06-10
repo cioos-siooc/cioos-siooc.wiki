@@ -4,10 +4,10 @@ This page will be used to summarize controlled vocabularies which have been adop
 
 # Adopted Vocabularies
 
-## # CIOOS EOVs
+## CIOOS EOVs
 Content pending
 
-## # CF Standard Names
+## CF Standard Names
 Reference - http://cfconventions.org/standard-names.html and http://vocab.nerc.ac.uk/collection/P07/current/
 
 Application
@@ -18,7 +18,7 @@ Rationale
 * active governance and engagement opportunities
 * aligns well with NetCDF CF Conventions for data delivery through ERDDAP
 
-## # Government of Canada Core Subject thesaurus 
+## Government of Canada Core Subject thesaurus 
 Reference - http://canada.multites.net/cst/def.asp?lang=En&n=E5807AB0-1
 
 Application
@@ -58,7 +58,7 @@ Rationale
 * active governance through https://vocab.ices.dk/Request/Login.aspx?ReturnUrl=%2frequest%2f
 * increasingly well adopted within oceangraphic community
 
-## # SeaVoX Platform Categories
+## SeaVoX Platform Categories
 Reference - http://vocab.nerc.ac.uk/collection/L06/current/
 
 Application
