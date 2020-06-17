@@ -1,4 +1,4 @@
-| Document name | RA | Publication Status | Link |
+| Document name | RA | Availability | Link |
 | --- | --- | --- | --- |
 | Data intake form | Atlantic | CIOOS Atlantic Website | [data intake](https://form.jotform.com/200987157031050) |
 | Metadata outline | Atlantic | CIOOS Atlantic URL | [CIOOS profile](https://cioosatlantic.ca/profile/) |
