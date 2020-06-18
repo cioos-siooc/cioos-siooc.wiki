@@ -1,11 +1,13 @@
-| Document name | RA | Availability | Link |
-| --- | --- | --- | --- |
-| Data intake form | Atlantic | CIOOS Atlantic Website | [data intake](https://form.jotform.com/200987157031050) |
-| Metadata outline | Atlantic | CIOOS Atlantic URL | [CIOOS profile](https://cioosatlantic.ca/profile/) |
-| Metadata entry form | Atlantic | Google form (publicly accessible) | [metadata entry](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
-| YAML to CIOOS XML tool | National | CIOOS GitHub | [YAML to XML](https://github.com/cioos-siooc/metadata-xml)
-| ERDDAP to CIOOS XML tool | National | CIOOS GitHub | [ERDDAP to XML](https://github.com/cioos-siooc/erddap-iso-metadata) |
-| Data intake manual | SLGO | Internal document	| |
+| Document name | RA | Document Type | Availability | Link |
+| --- | --- | --- | --- | --- |
+| Data intake form | Atlantic | CIOOS Atlantic Website | Public | [CIOOS Atlantic data intake form](https://form.jotform.com/200987157031050) |
+| Metadata outline | Atlantic | CIOOS Atlantic URL | Public | [CIOOS Profile](https://cioosatlantic.ca/profile/) |
+| Metadata entry form | Atlantic | Google Form | Public | [CIOOS Atlantic metadata entry form](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
+| CIOOS metadata YAML to XML conversion tool | National | CIOOS GitHub | Public | [metadata-xml](https://github.com/cioos-siooc/metadata-xml)
+| CIOOS metadata ERDDAP to XML tool | National | CIOOS GitHub | Public | [erddap-iso-metadata](https://github.com/cioos-siooc/erddap-iso-metadata) |
+| Data intake manual | SLGO | PDF | SLGO |
+| Metadata entry form (en) | SLGO | Google Form | Public | [SLGO metadata entry form (en)](https://docs.google.com/forms/d/e/1FAIpQLSdBUr3hj29r0yupolJez06bP8K_i3oj7QGQOI9Sh6pNTEIkJw/viewform) |
+| Metadata entry form (fr) | SLGO | Google Form | Public | [SLGO metadata entry form (fr)](https://docs.google.com/forms/d/e/1FAIpQLScsvb5t9tyCbIGzVFuuGC1h4IZPEPYEfp3rVO-KOGM2BhapyA/viewform) |
 
 
 
