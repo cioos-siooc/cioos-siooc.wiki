@@ -1,7 +1,7 @@
 | Document name | RA | Document Type | Availability | Link |
 | --- | --- | --- | --- | --- |
 | Data intake form | Atlantic | CIOOS Atlantic Website | Public | [CIOOS Atlantic data intake form](https://form.jotform.com/200987157031050) |
-| Metadata profile overview | Atlantic | CIOOS Atlantic URL | Public | [CIOOS Profile](https://cioosatlantic.ca/profile/) |
+| Metadata profile overview | Atlantic | URL | Public | [CIOOS Profile](https://cioosatlantic.ca/profile/) |
 | Metadata entry form | Atlantic | Google Form | Public | [CIOOS Atlantic metadata entry form](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
 | Metadata entry form documentation | Atlantic | Google Doc | Public | [CIOOS Atlantic metadata form docs](https://docs.google.com/document/d/1gXo871HKPHjBbR9zy_mtVEb3K8NOl_XHp-AJuJjxMJI/edit?usp=sharing) |
 | CIOOS metadata YAML to XML conversion tool | National | CIOOS GitHub | Public | [metadata-xml](https://github.com/cioos-siooc/metadata-xml)
