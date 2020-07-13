@@ -1,9 +1,9 @@
 | Document name | RA | Document Type | Availability | Link |
 | --- | --- | --- | --- | --- |
-| CIOOS metadata profile version 1 | National | Google Sheet | CIOOS | [CIOOS MDP V1](https://docs.google.com/spreadsheets/d/1NiVJQutKS4nLZcC6kLBdlwfvOP-YbNtOs69LrHVBj34/edit?usp=sharing) |
+| Metadata profile version 1 | National | Google Sheet | CIOOS | [CIOOS MDP V1](https://docs.google.com/spreadsheets/d/1NiVJQutKS4nLZcC6kLBdlwfvOP-YbNtOs69LrHVBj34/edit?usp=sharing) |
 | Metadata profile overview | National | URL | Public | [CIOOS Profile](https://cioosatlantic.ca/profile/) |
-| CIOOS metadata YAML to XML conversion tool | National | CIOOS GitHub | Public | [metadata-xml](https://github.com/cioos-siooc/metadata-xml)
-| CIOOS metadata ERDDAP to XML tool | National | CIOOS GitHub | Public | [erddap-iso-metadata](https://github.com/cioos-siooc/erddap-iso-metadata) |
+| Metadata YAML to XML conversion tool | National | CIOOS GitHub | Public | [metadata-xml](https://github.com/cioos-siooc/metadata-xml)
+| Metadata ERDDAP to XML tool | National | CIOOS GitHub | Public | [erddap-iso-metadata](https://github.com/cioos-siooc/erddap-iso-metadata) |
 | Data intake manual | SLGO | PDF | SLGO |
 | Metadata entry form (en) | SLGO | Google Form | Public | [SLGO metadata entry form (en)](https://docs.google.com/forms/d/e/1FAIpQLSdBUr3hj29r0yupolJez06bP8K_i3oj7QGQOI9Sh6pNTEIkJw/viewform) |
 | Metadata entry form (fr) | SLGO | Google Form | Public | [SLGO metadata entry form (fr)](https://docs.google.com/forms/d/e/1FAIpQLScsvb5t9tyCbIGzVFuuGC1h4IZPEPYEfp3rVO-KOGM2BhapyA/viewform) |
