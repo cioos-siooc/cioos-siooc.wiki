@@ -1,5 +1,6 @@
 | Document name | RA | Document Type | Availability | Link |
 | --- | --- | --- | --- | --- |
+| Public facing Metadata entry form (en) | National | Google Form | CIOOS | [Public facing Metadata entry form](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
 | Metadata entry form template (en) | National | Google Form | CIOOS | [Metadata entry form template](https://docs.google.com/forms/d/1wpKP-Mjy2Vb3G0RZrj9Io4gxm4jMWbaGNbTEnsCR9tE/edit?usp=sharing) |
 | Metadata entry form template (fr) | National | Google Form | CIOOS | [SIOOC formulaire de saisie de métadonnées](https://docs.google.com/forms/d/12mTldeE3E9eBUnNbkdtxY69JCiET-gkF7GmaYHaEVIw/edit?usp=sharing) |
 | Metadata entry form documentation (en) | National | Google Doc | Public | [Metadata form documentation](https://docs.google.com/document/d/1E4HViqb0do7R6MFzoZud4KPJCv9NTYwgxq1U4IZULGM/edit?usp=sharing) |
