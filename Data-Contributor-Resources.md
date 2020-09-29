@@ -1,6 +1,5 @@
 | Document name | RA | Document Type | Availability | Link |
 | --- | --- | --- | --- | --- |
-| CIOOS Atlantic's public facing Metadata entry form (en) | Atlantic | Google Form | CIOOS | [Public facing Metadata entry form](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
 | Metadata entry form template (en) | National | Google Form | CIOOS | [Metadata entry form template](https://docs.google.com/forms/d/1wpKP-Mjy2Vb3G0RZrj9Io4gxm4jMWbaGNbTEnsCR9tE/edit?usp=sharing) |
 | Metadata entry form template (fr) | National | Google Form | CIOOS | [SIOOC formulaire de saisie de métadonnées](https://docs.google.com/forms/d/12mTldeE3E9eBUnNbkdtxY69JCiET-gkF7GmaYHaEVIw/edit?usp=sharing) |
 | Metadata entry form documentation (en) | National | Google Doc | Public | [Metadata form documentation](https://docs.google.com/document/d/1E4HViqb0do7R6MFzoZud4KPJCv9NTYwgxq1U4IZULGM/edit?usp=sharing) |
@@ -9,6 +8,8 @@
 | Data intake manual (en) | SLGO | PDF | Public | [Environmental Data Management - Best Practices](https://ogsl.ca/en/data-management-guide/) |
 | Data intake manual (fr) | SLGO | PDF | Public | [Bonnes pratiques en gestion de données environnementales](https://ogsl.ca/fr/guide-gestion-de-donnees/) |
 | Data intake form | Atlantic | JotForm | Public | [CIOOS Atlantic data intake form](https://form.jotform.com/200987157031050) |
+| CIOOS Atlantic's public facing Metadata entry form (en) | Atlantic | Google Form | CIOOS | [Public facing Metadata entry form](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
+| [Under Construction] Metadata entry form | National | Web interface | CIOOS | [Metadata entry form](https://cioos-siooc.github.io/metadata-entry-form) |
 
 
 
