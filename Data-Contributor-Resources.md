@@ -10,7 +10,9 @@
 | Data intake form | Atlantic | JotForm | Public | [CIOOS Atlantic data intake form](https://form.jotform.com/200987157031050) |
 | CIOOS Atlantic's public facing Metadata entry form (en) | Atlantic | Google Form | CIOOS | [Public facing Metadata entry form](https://docs.google.com/forms/d/e/1FAIpQLSfm3PaQpB2BnlN_CJG89q--Z3b2FHP6vzZ24y4jUrlvg234kQ/viewform) |
 | [Under Construction] Metadata entry form | National | Web interface | CIOOS | [Metadata entry form](https://cioos-siooc.github.io/metadata-entry-form) |
-
+| Metadata YAML sample record | National | Public | [Sample YAML metadata record](https://github.com/cioos-siooc/metadata-xml/blob/master/sample_records/record.yml) |
+| Metadata YAML record validator | National | CIOOS | [YAML metadata validation form](https://cioos-siooc.github.io/cioos-yaml-metadata-validate/) |
+| Metadata XML record validator | National | CIOOS | [XML metadata validation form](https://pac-dev1.cioos.org/dev/validate/) |
 
 
 
