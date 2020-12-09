@@ -18,10 +18,16 @@ A pull request for the CIOOS/CKAN theme addressing this issue [is currently unde
 ## Long-term solution
 
 ### Extend the definition of an Organization in CKAN
-Extend the CKAN schema for organizations to include an optional field for Research Organization Registry (ROR) IDs, this can be referenced to enable deduplication efforts.  A less authoritative fallback would be to use the URL for the organization if they do not have an ROR or similar identifier to leverage.
+Extend the CKAN schema for organizations to include an optional field for Research Organization Registry (ROR) IDs, this can be referenced to enable deduplication efforts for organizations that have an ROR ID.
+
+A less authoritative fallback would be to use the URL for the organization if they do not have an ROR or similar identifier to leverage.
+
+Organizations that qualify for an ROR ID [can request one](https://ror.org/curation/), this can potentially be facilitated by engagement teams during initial integration efforts.
 
 ### Extend the definition of a Dataset in CKAN
-Extend the CKAN schema for datasets to include a list of 1 or more organization IDs that have some form of ownership of a dataset.  This allows multiple organizations to be linked to a dataset without breaking existing CKAN functionality or the ability of our catalogues to interact with other CKAN instances.
+Extend the CKAN schema for datasets to include a list of 1 or more organization IDs that have some form of ownership of a dataset.
+
+This allows multiple organizations to be linked to a dataset without breaking existing CKAN functionality or the ability of our catalogues to interact with other CKAN instances.
 
 ### Integrate authoritative sources into Metadata form
 Integrate CIOOS organization lists from CKAN catalogues and ROR into the [metadata form project](https://github.com/cioos-siooc/metadata-entry-form).  
