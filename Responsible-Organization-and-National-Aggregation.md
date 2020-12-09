@@ -1,5 +1,3 @@
-# Responsible Organization(s) and National Aggregation
-
 ## Problem
 The current method of aggregating metadata from the catalogues of Regional Associations (RAs) into the national catalogue assigns all datasets to an the RA as an organization.  The harvested records, in turn, point back to the source RA where the proper organization is mapped to the dataset.
 
@@ -36,4 +34,6 @@ Integrate CIOOS organization lists from CKAN catalogues and ROR into the [metada
 
 If the creation of duplicates can be eliminated from future integration efforts then we only need to worry about addressing the duplicates that already exist in our current catalogues.
 
-**NOTE:** ROR provides a monthly data dump of all organizations that could alternatively be used as a reference.
+**NOTES:**
+ - ROR provides a monthly data dump of all organizations that could alternatively be used as a reference.
+ - References Solutions Architecture Meeting Minutes 2020-12-09
