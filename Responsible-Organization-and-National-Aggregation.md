@@ -1,26 +1,26 @@
 ## Problem
-The current method of aggregating metadata from the catalogues of Regional Associations (RAs) into the national catalogue assigns all datasets to an the RA as an organization.  The harvested records, in turn, point back to the source RA where the proper organization is mapped to the dataset.
+The current method of aggregating metadata from the catalogues of Regional Associations (RAs) into the national catalogue assigns all datasets to the RA as an organization.  The harvested records, in turn, point back to the source RA where the proper organization is mapped to the dataset.
 
 Since all records point back to their source RA attribution isn't lost and the metadata records still point to the originating organization, however, the presentation is confusing and creates the impression that the RA is taking credit for datasets that belong to other organizations.
 
-## Reason for initial solution
+## Reason for the initial solution
 Aggregating all records into an RA organization was done primarily for simplicity and consistency.  Using this approach sidesteps the issue of multiple versions of the same organization being aggregated to the national catalogue and fragmenting datasets across multiple copies of the same organization.
 
 Functionally this works quite well and is a low-maintenance approach to what is otherwise a complex problem.
 
 ## Short-term solution
-At the national level, the side bar that displays the organization the dataset belongs to will be disabled in favour of a "Responsible Organizations" block that lists 1 or more organizations that have ownership of the dataset.  Presentation at the RA level will remain unchanged.  Options will be added to the CKAN configuration to allow this behaviour to be controlled at each deployment.
+At the national level, the sidebar that displays the organization the dataset belongs to will be disabled in favour of a "Responsible Organizations" block that lists 1 or more organizations that have ownership of the dataset.  Presentation at the RA level will remain unchanged.  Options will be added to the CKAN configuration to allow this behaviour to be controlled at each deployment.
 
 A pull request for the CIOOS/CKAN theme addressing this issue [is currently under review](https://github.com/cioos-siooc/ckanext-cioos_theme/pull/36). 
 
 ## Long-term solution
 
 ### Extend the definition of an Organization in CKAN
-Extend the CKAN schema for organizations to include an optional field for Research Organization Registry (ROR) IDs, this can be referenced to enable deduplication efforts for organizations that have an ROR ID.
+Extend the CKAN schema for organizations to include an optional field for Research Organization Registry (ROR) IDs, this can be referenced to enable deduplication efforts for organizations that have a ROR ID.
 
-A less authoritative fallback would be to use the URL for the organization if they do not have an ROR or similar identifier to leverage.
+A less authoritative fallback would be to use the URL for the organization if they do not have a ROR or similar identifier to leverage.
 
-Organizations that qualify for an ROR ID [can request one](https://ror.org/curation/), this can potentially be facilitated by engagement teams during initial integration efforts.
+Organizations that qualify for a ROR ID [can request one](https://ror.org/curation/), this can potentially be facilitated by engagement teams during initial integration efforts.
 
 ### Extend the definition of a Dataset in CKAN
 Extend the CKAN schema for datasets to include a list of 1 or more organization IDs that have some form of ownership of a dataset.
