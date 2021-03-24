@@ -1,6 +1,6 @@
 **Data ingestion pipeline in OBIS** 
 
-It is necessary to start a procedure to become a publisher in OBIS Canada
+It is necessary to start a procedure to become a publisher in OBIS Canada and have access to the IPT.
 
 1. Data formatting according to the Darwin Core standard
 2. Using OBIS IPT to Embed Files and Create Metadata
