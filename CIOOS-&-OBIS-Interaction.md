@@ -21,7 +21,7 @@ Actuellement les métadonnées doivent être remplies pour le catalogue de CIOOS
 Will need to think about the CIOOS metadata form and how to transform / adapt it to support biodiversity data. 
 Or create another one adapted for biodiversity and give the partner the choice to choose the form to be filled out for CIOOS according to their type of data? 1 metadata form for physical, chemical and other type of data, and corresponding to ISO 19115 standard. 1 metadata form for biological data corresponding to EML standard.
 
-**Case Study : **
+**Case Study :**
 
 **The St.Lawrence Region (SLGO actual pipeline --- the way to OBIS)**
 
