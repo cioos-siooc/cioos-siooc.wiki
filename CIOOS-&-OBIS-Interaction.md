@@ -16,6 +16,7 @@ It is necessary to start a procedure to become a publisher in OBIS Canada and ha
 **Remarks :**
 
 **Metadata**
+
 Actuellement les métadonnées doivent être remplies pour le catalogue de CIOOS et dans l'IPT. It looks like there is an R tool that could be used to automate the entry of metadata in one place (R tools exist for walking between EML/ other metadata to/from IPT) the R package is called EML. Need people to explore this solution.
 
 Will need to think about the CIOOS metadata form and how to transform / adapt it to support biodiversity data. 
