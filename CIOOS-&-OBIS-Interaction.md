@@ -1,4 +1,4 @@
-**Data ingestion pipeline in OBIS** 
+# **Data ingestion pipeline in OBIS** 
 
 It is necessary to start a procedure to become a publisher in OBIS Canada and have access to the IPT.
 
@@ -6,14 +6,14 @@ It is necessary to start a procedure to become a publisher in OBIS Canada and ha
 2. Using OBIS IPT to Embed Files and Create Metadata
 3. Publishing the dataset in OBIS
 
-**Essential thoughts and questions to address** 
+# **Essential thoughts and questions to address** 
 
 - If we go in the direction of OBIS, do we make Darwin Core the only supported standard for Biodiversity data by CIOOS? For example must all biodiversity data go into OBIS? Does the one that will not go in OBIS still have to follow DwC standards? 
 - Will someone do a data quality / check for the biodiversity data in each RA? Or is it the partners' responsibility to do so?
 - Would CIOOS become the publisher in OBIS? or should the associations or individual partners should be the publishers?
 - Do we want to integrate the data into our catalogs and then send it to OBIS Canada? Or go get the data in OBIS and put it in our catalogs? Note that harvesting would hardly be possible, development time required.
 
-**Remarks :**
+# **Remarks :**
 
 **Metadata**
 
@@ -22,7 +22,7 @@ Actuellement les métadonnées doivent être remplies pour le catalogue de CIOOS
 Will need to think about the CIOOS metadata form and how to transform / adapt it to support biodiversity data. 
 Or create another one adapted for biodiversity and give the partner the choice to choose the form to be filled out for CIOOS according to their type of data? 1 metadata form for physical, chemical and other type of data, and corresponding to ISO 19115 standard. 1 metadata form for biological data corresponding to EML standard.
 
-**Case Study :**
+# **Case Study :**
 
 **The St.Lawrence Region (SLGO actual pipeline --- the way to OBIS)**
 
