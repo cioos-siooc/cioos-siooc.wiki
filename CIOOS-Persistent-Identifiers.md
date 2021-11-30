@@ -1,19 +1,7 @@
 # CIOOS Persistent Identifiers
 
-All organizations constituting CIOOS regional associations and the data stewardship node are members of the DataCite Canada Consortium (DCAN). 
+Documentation of internal workflows for minting and managing persistent identifiers for CIOOS datasets is being drafted here:
+https://docs.google.com/document/d/1zNROQen8ynL9Z_djkOgnEFYsNh4rbZa4PuBvZJqv2lk/edit#
+and will be copied into this wiki page once complete.
 
-
-## Background
-
-## Implementation
-
-### Pacific
-
-#### Ocean Networks Canada
-https://wiki.oceannetworks.ca/display/DP/Data+Citations
-
-#### Data Stewardship Node
-
-### Gulf
-
-### Atlantic
+User-facing documentation for CIOOS data providers who are interested in having DOIs minted for their datasets will be drafted once the internal workflow documentation has been completed.
