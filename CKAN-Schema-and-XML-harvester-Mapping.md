@@ -1,4 +1,4 @@
-For the most up to date field mappings, visit /schemamap.html on any of the CIOOS hosted CKAN instances. For example https://catalogue.cioospacific.ca/schemamap.html
+For the most up-to-date field mappings, visit /schemamap on any of the CIOOS hosted CKAN instances. For example https://catalogue.cioospacific.ca/schemamap
 
 The XML paths are searched, in order, until a match is found at which point the matching node is processed and the harvester stops searching. All fields contain ISO19139 paths, while most fields also contain ISO19115-2 paths. Fields will be updated from ISO19139 to ISO19115-2 as needed.
 
