@@ -24,6 +24,11 @@ CIOOS is considering inclusion of EBVs as either CIOOS EOVs or required metadata
 
 https://geobon.org/ebvs/what-are-ebvs/
 
+## Additional Supported Variables
+
+See the information here:
+https://github.com/cioos-siooc/cioos-siooc/wiki/Additional-Supported-Variables
+
 ## Restricted EOVs
 
 CIOOS is working to support datasets where at least some of the variables are fully open, while other variables are also available as part of the dataset, but have additional restrictions in place on their access and use. This will be supported using the restricted EOV plugin. More information about this can be found here:
