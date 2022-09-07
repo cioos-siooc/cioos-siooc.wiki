@@ -24,6 +24,10 @@ CIOOS is considering inclusion of EBVs as either CIOOS EOVs or required metadata
 
 https://geobon.org/ebvs/what-are-ebvs/
 
+## Internal CIOOS EOV information sheet
+
+https://docs.google.com/spreadsheets/d/1Df6ahH6LTjGWqlcl_iR7VB9QEagPC3Hn/edit#gid=1399983891
+
 ## Additional Supported Variables
 
 See the information here:
