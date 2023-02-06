@@ -13,7 +13,7 @@
 | Metadata YAML sample record | National | Public | YAML text file | [Sample YAML metadata record](https://github.com/cioos-siooc/metadata-xml/blob/master/sample_records/record.yml) |
 | Metadata YAML record validator | National | CIOOS | Web form | [YAML metadata validation form](https://cioos-siooc.github.io/cioos-yaml-metadata-validate/) |
 | Metadata XML record validator | National | CIOOS | Web form | [XML metadata validation form](https://pac-dev1.cioos.org/dev/validate/) |
-
+| ESIP Ocean Data Management Resources | National | Website | Public | [ESIP DM Resources](https://www.deepoceanobserving.org/pages/tips-for-managing-your-ocean-data?utm_medium=email&utm_source=GovDelivery) |
 
 
 
